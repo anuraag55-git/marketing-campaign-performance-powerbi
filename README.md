@@ -1,62 +1,54 @@
 # Marketing Campaign Performance Analytics Dashboard
 
-## Overview
+An interactive Power BI dashboard for exploring multi-channel marketing campaign performance across platforms, campaign types, audience segments and regions.
 
-An interactive Power BI dashboard designed to analyze multi-channel
-marketing campaign performance across platforms, campaign types,
-audience segments, and regions.
+## Dashboard overview
 
-## Tools & Technologies
+The report is organized into three analytical views:
 
-- Power BI
-- Power Query
-- DAX
-- Data Modeling
-- Data Visualization
+| Page | Focus |
+|---|---|
+| Campaign Overview | Campaign spend, revenue, ROI, click-through rate and conversion performance |
+| Platform & Funnel | Platform comparisons and conversion-funnel analysis |
+| Audience & Region | Performance across audience segments and geographic regions |
 
-## Key KPIs
+## Key performance indicators
 
 - Total Spend
 - Total Revenue
-- ROI
+- Return on Investment (ROI)
 - Click-Through Rate (CTR)
 - Conversion Rate
 - Cost Per Click (CPC)
 - Cost Per Mille (CPM)
 - Customer Acquisition Cost (CAC)
 
-## Dashboard Pages
+## Tools and concepts
 
-### 1. Campaign Overview
-Provides a high-level view of campaign spending, revenue, ROI,
-CTR, and conversion performance.
+- **Power BI** — dashboard development and interactive reporting
+- **Power Query** — data transformation
+- **DAX** — calculated measures and key performance indicators
+- **Data modelling** — organizing data for analysis
+- **Data visualization** — communicating trends and comparisons
 
-### 2. Platform & Funnel
-Compares marketing platforms and analyzes the campaign
-conversion funnel.
+## Analysis capabilities
 
-### 3. Audience & Region
-Analyzes campaign performance across audience segments
-and geographic regions.
-
-## Key Features
-
-- Interactive slicers
-- KPI cards
+- Interactive slicers for exploring report segments
+- KPI cards for at-a-glance performance monitoring
 - Campaign trend analysis
-- Platform comparison
-- Conversion funnel analysis
+- Marketing-platform comparison
+- Conversion-funnel analysis
 - Audience segmentation
 - Regional performance analysis
-- DAX-based KPIs
 
-## Dashboard Preview
+## Project context
 
-The Power BI report contains three interactive pages covering
-campaign overview, platform and funnel analysis, and audience
-and regional performance.
+This repository is maintained as a learning and portfolio demonstration based on an existing Power BI dashboard project. The report contains three interactive pages covering campaign overview, platform and funnel analysis, and audience and regional performance.
 
-## Attribution
+## Suggested portfolio additions
 
-This project is based on an existing Power BI dashboard repository
-and is maintained here for learning and portfolio demonstration.
+To make the analysis easier to evaluate, include the Power BI report file (if redistribution is permitted), screenshots of each report page, the data dictionary, and a short explanation of the business questions and DAX measures.
+
+---
+
+*Focus: business intelligence, marketing analytics and data storytelling.*
