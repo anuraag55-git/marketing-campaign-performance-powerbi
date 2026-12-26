@@ -53,6 +53,10 @@ The existing project documentation identifies the following business measures:
 
 ## Analytical workflow
 
+<p align="center">
+  <img src="assets/workflow-overview.svg" alt="CAMPAIGN ANALYTICS · POWER BI — workflow diagram" width="100%">
+</p>
+
 ```mermaid
 flowchart TD
   A[Campaign source data] --> B[Power Query]
