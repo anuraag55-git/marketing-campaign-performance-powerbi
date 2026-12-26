@@ -1,129 +1,121 @@
-![Project banner](assets/project-banner.svg)
+![Marketing analytics project banner](assets/project-banner.svg)
 
-<div align="center">
+# Marketing Campaign Performance — Power BI
 
-# Marketing Campaign Performance Analytics Dashboard
+**A three-page Power BI report for exploring campaign spend, revenue, platform performance, conversion stages, audience segments and regional patterns.**
 
-**Explore campaign spend, revenue, engagement and conversion performance with Power BI**
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black)
+![Power Query](https://img.shields.io/badge/Power%20Query-217346?logo=microsoft-excel&logoColor=white)
+![DAX](https://img.shields.io/badge/DAX-Data%20Modeling-6C63A8)
 
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Power Query](https://img.shields.io/badge/Power%20Query-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-![DAX](https://img.shields.io/badge/DAX-Data%20Modeling-6C63A8?style=for-the-badge)
+## Business question
 
-</div>
+How do campaign outcomes vary across channels, campaign types, audience groups and regions? This report brings high-level campaign indicators and more focused comparisons into one interactive Power BI file.
 
-## Business Overview
+## Report pages
 
-This project presents an interactive Power BI dashboard for analysing multi-channel marketing campaign performance across platforms, campaign types, audience segments and regions.
+### 1. Campaign Overview
 
-It is designed to help users move from high-level performance monitoring to more focused comparisons of channels, conversion stages and audience groups.
+![Campaign Overview — Power BI report screenshot](Campaign-Overview.png.png)
 
-## Dashboard Walkthrough
+Provides the top-level campaign performance view. The repository also contains a second copy of this exported image named `Screenshot 2026-08-29 153035.png`.
 
-| Page | What it helps explore |
+### 2. Platform & Funnel
+
+![Platform and Funnel — Power BI report screenshot](Platform-Funnel.png.png)
+
+Supports platform comparison and review of the conversion funnel.
+
+### 3. Audience & Region
+
+![Audience and Region — Power BI report screenshot](Audience-Region.png.png)
+
+Supports audience-segment and geographic comparisons.
+
+These are the PNG report exports committed with the project. Use the PBIX file for interactive filtering; the static images do not preserve slicer interaction or drill-down.
+
+## KPI coverage
+
+The existing project documentation identifies the following business measures:
+
+| KPI | Interpretation |
 |---|---|
-| **Campaign Overview** | Campaign spend, revenue, ROI, click-through rate and conversion performance |
-| **Platform & Funnel** | Platform comparisons and the campaign conversion funnel |
-| **Audience & Region** | Performance differences across audience segments and geographic regions |
+| Total Spend | Campaign investment |
+| Total Revenue | Revenue attributed in the report |
+| ROI | Return relative to campaign spend |
+| CTR | Click-through rate |
+| Conversion Rate | Conversion relative to the report's defined denominator |
+| CPC | Cost per click |
+| CPM | Cost per thousand impressions |
+| CAC | Customer acquisition cost |
 
-## Key Performance Indicators
+**Measure definitions:** The PBIX is the source of truth for the DAX expressions, denominators and filter context. The binary report was not introspected in this documentation pass, so this README does not invent formulas, transformation steps, relationship cardinalities or numeric findings.
 
-| KPI | Business question |
-|---|---|
-| Total Spend | How much was invested in campaigns? |
-| Total Revenue | How much revenue was attributed to campaigns? |
-| Return on Investment (ROI) | How does attributed return compare with spend? |
-| Click-Through Rate (CTR) | How effectively do campaigns generate clicks? |
-| Conversion Rate | How effectively do clicks or interactions become conversions? |
-| Cost Per Click (CPC) | What is the average cost of a click? |
-| Cost Per Mille (CPM) | What is the cost per thousand impressions? |
-| Customer Acquisition Cost (CAC) | What is the cost associated with acquiring a customer? |
+## Analytical workflow
 
-*Use the definitions and calculation logic in the Power BI model as the source of truth for each metric.*
-
-## Analysis Highlights
-
-- Monitor campaign-level spend and revenue
-- Compare performance across marketing platforms
-- Review conversion-funnel movement
-- Explore audience-segment differences
-- Compare regional campaign outcomes
-- Use interactive slicers to focus the report
-
-## Analytical Flow
+<p align="center">
+  <img src="assets/workflow-overview.svg" alt="CAMPAIGN ANALYTICS · POWER BI — workflow diagram" width="100%">
+</p>
 
 ```mermaid
 flowchart TD
-    A[Campaign data] --> B[Power Query]
-    B --> C[Data preparation]
-    C --> D[Data model]
-    D --> E[DAX measures]
-    E --> F[Campaign overview]
-    E --> G[Platform and funnel analysis]
-    E --> H[Audience and regional analysis]
+  A[Campaign source data] --> B[Power Query]
+  B --> C[Prepared tables]
+  C --> D[Power BI data model]
+  D --> E[DAX measures]
+  E --> F[Campaign Overview]
+  E --> G[Platform & Funnel]
+  E --> H[Audience & Region]
+  I[Report slicers and filters] --> F
+  I --> G
+  I --> H
 ```
 
-## Tools and Technologies
+The workflow describes the report's documented analytical layers. Exact source queries and model relationships should be confirmed in Power BI Desktop before being treated as implementation specifications.
 
-| Tool | Role |
-|---|---|
-| Power BI | Interactive dashboard and visual analytics |
-| Power Query | Data preparation and transformation |
-| DAX | Measures and KPI calculations |
-| Data modelling | Relationships and analytical structure |
-| Data visualization | KPI cards, comparisons, trends and funnel views |
+## Open the report
 
-## How to Explore the Dashboard
+1. Install **Microsoft Power BI Desktop** on Windows.
+2. Clone or download this repository.
+3. Open `Marketing Campaign Performance Dashboard.pbix` in Power BI Desktop.
+4. If Power BI requests a data-source path or credentials, configure the source expected by the report.
+5. Review the three report pages and interact with the available slicers and filters.
 
-1. Open the Power BI report file included in this repository using **Power BI Desktop**.
-2. Allow the report to load its data model and visuals.
-3. Start with **Campaign Overview** to understand the high-level metrics.
-4. Move to **Platform & Funnel** to compare channels and conversion stages.
-5. Open **Audience & Region** to examine segment and geographic patterns.
-6. Use the available slicers to narrow the analysis and compare subsets.
+The PBIX file is included at the repository root. This repository does not currently document a separate data-refresh or gateway deployment process.
 
-The report file and any required data files must remain in their expected relative locations. If a data-source prompt appears, follow the source configuration used by the project.
+## Repository contents
 
-## Repository Contents
+```text
+.
+├── Marketing Campaign Performance Dashboard.pbix
+├── Campaign-Overview.png.png
+├── Platform-Funnel.png.png
+├── Audience-Region.png.png
+├── Screenshot 2026-08-29 153035.png
+├── assets/
+│   └── project-banner.svg
+└── README.md
+```
 
-The Power BI report is the primary deliverable. Review the files included in the repository for the report, source data and any supporting material. This README intentionally does not assume filenames or external data-source credentials that have not been confirmed.
+## Visual and interaction notes
 
-## Dashboard Screenshots
+- The screenshots are static exports, not an interactive embedded report.
+- Some visuals in the current PBIX are disabled or inactive; their state should be reviewed in Power BI Desktop before presenting the report as fully interactive.
+- KPI values depend on report filters, source data and measure definitions.
+- Regional and audience differences are descriptive and should not be presented as causal conclusions without further analysis.
 
-These previews are the actual PNG exports stored in this repository. They show the report pages as built in Power BI; use the PBIX file for interactive filtering and drill-down.
+## Validation status
 
-### Campaign Overview
+The PBIX and three page exports are present in the repository. The screenshots were checked against the committed file names and linked directly above. The PBIX could not be opened or executed in Power BI Desktop from the connected GitHub environment; DAX formulas, Power Query steps, model relationships, refresh behaviour and disabled visual details were therefore not independently validated here.
 
-![Campaign overview report page](Campaign-Overview.png.png)
+## Future improvements
 
-### Platform and Funnel
+- Export and document the DAX definitions for the main KPIs.
+- Record the dataset source, schema, data dictionary and refresh process.
+- Document model relationships and Power Query transformations.
+- Add a concise, filter-aware insight summary with exact figures and context.
+- Review and either enable, replace or explain disabled visuals.
 
-![Platform and funnel report page](Platform-Funnel.png.png)
+## Author
 
-### Audience and Region
-
-![Audience and region report page](Audience-Region.png.png)
-
-[Open the Power BI report file](Marketing%20Campaign%20Performance%20Dashboard.pbix) · [Browse repository files](https://github.com/anuraag55-git/marketing-campaign-performance-powerbi)
-
-## Interpretation Notes
-
-- KPI values depend on the source data, filters and DAX definitions.
-- ROI and conversion calculations should be interpreted using the report's own measure definitions.
-- Regional and audience comparisons describe the dataset and should not automatically be treated as causal findings.
-
-## Future Enhancements
-
-- Add clear screenshots of all three report pages
-- Document the dataset source, schema and refresh process
-- Include the DAX definitions for the principal KPIs
-- Add a short set of business questions and evidence-backed findings
-- Document any data-cleaning assumptions and model relationships
-
----
-
-<div align="center">
-
-**Turning campaign data into clearer marketing performance insights.**
-
-</div>
+**Popuri Anuraag** · [GitHub](https://github.com/anuraag55-git)
