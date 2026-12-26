@@ -86,9 +86,23 @@ The report file and any required data files must remain in their expected relati
 
 The Power BI report is the primary deliverable. Review the files included in the repository for the report, source data and any supporting material. This README intentionally does not assume filenames or external data-source credentials that have not been confirmed.
 
-## Screenshots and Report Preview
+## Dashboard Screenshots
 
-The dashboard is organised into three report pages described above. No screenshot is embedded here because a verified screenshot asset was not available in the repository content inspected for this update. Add genuine exported screenshots of each page to the repository when available; avoid fabricated dashboard previews.
+These previews are the actual PNG exports stored in this repository. They show the report pages as built in Power BI; use the PBIX file for interactive filtering and drill-down.
+
+### Campaign Overview
+
+![Campaign overview report page](Campaign-Overview.png.png)
+
+### Platform and Funnel
+
+![Platform and funnel report page](Platform-Funnel.png.png)
+
+### Audience and Region
+
+![Audience and region report page](Audience-Region.png.png)
+
+[Open the Power BI report file](Marketing%20Campaign%20Performance%20Dashboard.pbix) · [Browse repository files](https://github.com/anuraag55-git/marketing-campaign-performance-powerbi)
 
 ## Interpretation Notes
 
